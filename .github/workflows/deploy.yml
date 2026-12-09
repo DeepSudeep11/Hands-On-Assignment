@@ -26,7 +26,7 @@ jobs:
 
       - name: Validate Required Files
         run: |
-          for file in index.html styles.css app.js
+          for file in site/index.html site/styles.css site/app.js
           do
             if [ ! -s "$SITE_DIR/$file" ]; then
               echo "ERROR: Missing or empty $file"
